@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Kit",
+  "description": "Estudio minimalista Quiet Luxury para diseñar, personalizar y comprar jerseys de Fútbol y Fórmula 1 en Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
